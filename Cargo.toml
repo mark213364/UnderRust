@@ -18,8 +18,8 @@ serde_json = "1"
 
 [package.metadata.android]
 runtime = "miniquad"
-debug_build_targets = ["aarch64-linux-android"]
-release_build_targets = ["aarch64-linux-android"]
+debug_build_targets = ["aarch64-linux-android", "armv7-linux-androideabi"]
+release_build_targets = ["aarch64-linux-android", "armv7-linux-androideabi"]
 
 [package.metadata.android.manifest]
 package = "org.underrust.game"
