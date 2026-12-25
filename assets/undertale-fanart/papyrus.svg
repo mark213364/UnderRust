@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560"><defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="7"/></filter></defs><ellipse cx="210" cy="526" rx="105" ry="13" fill="#000" opacity=".2" filter="url(#soft)"/>
+<path d="M152 343 L145 475 L193 475 L209 405 L231 405 L248 475 L296 475 L279 342Z" fill="#e9e7e1" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 466 Q170 456 194 473 L195 510 Q184 525 132 519 Q118 513 126 490Z M248 473 Q275 456 298 468 L314 506 Q311 524 260 520 Q243 515 240 493Z" fill="#e9e7e1" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 251 Q98 284 117 391 Q211 424 303 389 Q309 286 274 250Z" fill="#f0eee7" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 278 L209 322 L294 278 L276 345 L211 374 L144 344Z" fill="#d94143" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 285 Q90 304 90 359 Q94 381 119 378 L155 322Z M278 283 Q317 302 330 357 Q327 380 302 376 L265 322Z" fill="#f0eee7" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 128 Q148 75 208 69 Q269 72 283 130 L274 225 Q262 277 211 282 Q160 276 146 225Z" fill="#f5eee4" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 177 Q184 152 204 176 L200 211 Q181 226 164 207Z M225 176 Q244 153 261 177 L256 207 Q238 225 222 208Z" fill="#252431"/>
+<path d="M176 233 Q211 250 246 231 Q240 263 211 265 Q184 263 176 233Z" fill="#fff" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 265 Q210 291 281 265 L295 305 Q211 333 126 303Z" fill="#d94143" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M157 111 L119 83 L145 47 L185 78 L210 42 L234 79 L278 46 L301 86 L267 120Z" fill="#f0eee7" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
