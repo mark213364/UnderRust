@@ -21,6 +21,8 @@ jobs:
         with:
           targets: aarch64-linux-android
       - uses: android-actions/setup-android@v3
+        with:
+          packages: ''
       - uses: nttld/setup-ndk@v1
         with:
           ndk-version: r27c
