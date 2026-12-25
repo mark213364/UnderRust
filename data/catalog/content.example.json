@@ -1,0 +1,9 @@
+{
+  "rooms": [
+    { "id": "starting_room", "title": "Quiet Atrium" },
+    { "id": "practice_arena", "title": "Practice Arena" }
+  ],
+  "items": [
+    { "id": "small_tonic", "name": "Small Tonic", "description": "A simple restorative placeholder item." }
+  ]
+}

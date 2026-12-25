@@ -1,0 +1,7 @@
+/target
+*.apk
+*.aab
+*.log
+saves/
+controls-layout.json
+.DS_Store

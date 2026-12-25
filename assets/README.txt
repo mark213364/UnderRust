@@ -1,0 +1,1 @@
+No copyrighted game assets are included. Place only original assets or files you are legally entitled to use here. Do not commit extracted proprietary game sprites, music, dialogue, fonts, or other protected content.
