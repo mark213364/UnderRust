@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560"><defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="7"/></filter></defs><ellipse cx="210" cy="526" rx="105" ry="13" fill="#000" opacity=".2" filter="url(#soft)"/>
+<path d="M135 330 Q105 393 125 493 L192 493 L210 411 L232 411 L255 493 L323 493 Q335 394 285 330Z" fill="#68508a" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 481 Q158 468 192 489 L191 523 Q178 538 122 531 Q108 523 117 501Z M255 489 Q289 468 323 481 L337 516 Q332 535 276 531 Q254 526 249 503Z" fill="#d8b27b" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 262 Q88 296 112 392 Q210 432 309 392 Q318 296 282 262Z" fill="#614b80" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 282 Q85 307 89 366 Q95 389 120 381 L159 325Z M279 282 Q321 307 333 365 Q329 389 303 381 L263 325Z" fill="#e8dfd3" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 129 Q146 77 207 68 Q270 70 285 130 L277 230 Q263 283 211 288 Q158 280 144 230Z" fill="#e6d9c8" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 117 Q116 83 105 53 Q143 41 181 88 L193 110 M270 111 Q306 75 338 86 Q328 120 282 147" fill="none" stroke="#e0b65f" stroke-width="18" stroke-linecap="round"/>
+<path d="M165 194 Q181 180 198 193 M225 193 Q243 180 259 194" fill="none" stroke="#493a3d" stroke-width="8" stroke-linecap="round"/>
+<path d="M194 232 Q211 243 228 231" fill="none" stroke="#a76b68" stroke-width="6" stroke-linecap="round"/>
+<path d="M133 272 Q211 303 288 272 L304 319 Q211 354 117 319Z" fill="#d8b66f" stroke="#252333" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 303 L210 337 L270 303" fill="none" stroke="#f1dfaa" stroke-width="12"/>
+</svg>
