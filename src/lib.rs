@@ -25,11 +25,17 @@ fn window_conf() -> Conf {
 }
 
 #[macroquad::main(window_conf)]
-async fn main() {
+pub async fn main() {
     let mut game = game::Game::new();
     loop {
         game.update(get_frame_time());
         game.draw();
         next_frame().await;
     }
+}
+
+#[cfg(target_os = "android")]
+#[no_mangle]
+pub extern "C" fn quad_main() {
+    main();
 }
