@@ -2,9 +2,14 @@
 name = "underrust"
 version = "0.1.0"
 edition = "2021"
+autobins = false
 authors = ["UnderRust contributors"]
 description = "An original Rust game-engine prototype with Android support"
 license = "MIT"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib"]
 
 [dependencies]
 macroquad = "0.4"
