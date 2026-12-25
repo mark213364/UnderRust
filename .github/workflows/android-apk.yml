@@ -65,10 +65,13 @@ jobs:
       - name: Build release APK
         run: crossbundle build android --release
 
-      - name: Verify Release APK and both ARM architectures
+      - name: Verify architectures, sign, and name APK
         shell: bash
+        env:
+          BUILD_TOOLS: ${{ env.ANDROID_HOME }}/build-tools/36.0.0
         run: |
           set -euo pipefail
+
           mapfile -t APKS < <(find target/android -type f -path '*/outputs/apk/release/*.apk' -print | sort)
           if [ "${#APKS[@]}" -eq 0 ]; then
             echo "Release APK not found. Available APK files:"
@@ -81,21 +84,47 @@ jobs:
           echo "APK native libraries:"
           unzip -Z1 "$APK" | grep -E '^lib/[^/]+/[^/]+\.so$' || true
 
-          unzip -Z1 "$APK" | grep -q '^lib/arm64-v8a/.*\.so$' || {
-            echo "ARMv8 library missing from Release APK"
+          unzip -Z1 "$APK" | grep -q '^lib/arm64-v8a/[^/]*\.so$' || {
+            echo "ARMv8 native library missing from Release APK"
             exit 1
           }
-          unzip -Z1 "$APK" | grep -q '^lib/armeabi-v7a/.*\.so$' || {
-            echo "ARMv7 library missing from Release APK"
+          unzip -Z1 "$APK" | grep -q '^lib/armeabi-v7a/[^/]*\.so$' || {
+            echo "ARMv7 native library missing from Release APK"
             exit 1
           }
 
-          echo "Release APK contains ARMv8 and ARMv7 libraries."
+          echo "Both ARMv8 and ARMv7 libraries are present."
+
+          # Generate a temporary test-signing key. It is intentionally not stored in the repository.
+          SIGNING_PASSWORD="$(openssl rand -hex 24)"
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/underrust-test.jks" \
+            -storepass "$SIGNING_PASSWORD" \
+            -keypass "$SIGNING_PASSWORD" \
+            -alias underrust \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=UnderRust Test"
+
+          mkdir -p dist
+          "$BUILD_TOOLS/zipalign" -f -p 4 "$APK" "$RUNNER_TEMP/UnderRust-aligned.apk"
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks "$RUNNER_TEMP/underrust-test.jks" \
+            --ks-key-alias underrust \
+            --ks-pass "pass:$SIGNING_PASSWORD" \
+            --key-pass "pass:$SIGNING_PASSWORD" \
+            --out dist/UnderRust.apk \
+            "$RUNNER_TEMP/UnderRust-aligned.apk"
+
+          "$BUILD_TOOLS/apksigner" verify --verbose dist/UnderRust.apk
+          unzip -Z1 dist/UnderRust.apk | grep -q '^lib/arm64-v8a/[^/]*\.so$'
+          unzip -Z1 dist/UnderRust.apk | grep -q '^lib/armeabi-v7a/[^/]*\.so$'
+          echo "Final APK: dist/UnderRust.apk"
+          ls -lh dist/UnderRust.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: UnderRust-Android-ARMv8-ARMv7-APK
-          path: target/android/**/outputs/apk/release/*.apk
+          name: UnderRust-Android-ARMv8-ARMv7
+          path: dist/UnderRust.apk
           if-no-files-found: error
           retention-days: 30
