@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="580" viewBox="0 0 460 580">
+<defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6e8"/><stop offset="1" stop-color="#cbb9b4"/></linearGradient><linearGradient id="robe" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#765c9c"/><stop offset="1" stop-color="#3d416d"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6d58b"/><stop offset="1" stop-color="#bf8750"/></linearGradient></defs>
+<ellipse cx="230" cy="548" rx="120" ry="15" fill="#161827" opacity=".17"/>
+<path d="M160 354 Q126 399 142 500 L199 500 L222 428 L245 428 L268 500 L326 500 Q343 404 296 352Z" fill="url(#robe)" stroke="#34314d" stroke-width="10"/>
+<path d="M146 482 Q171 470 199 487 L198 526 Q190 541 137 535 Q122 529 130 505Z M269 487 Q297 470 326 483 L340 517 Q337 536 284 535 Q267 531 261 508Z" fill="url(#fur)" stroke="#34314d" stroke-width="8"/>
+<path d="M158 273 Q114 296 112 366 Q117 389 145 382 L181 321Z M300 274 Q343 297 350 365 Q344 388 317 382 L279 322Z" fill="url(#robe)" stroke="#34314d" stroke-width="9"/>
+<path d="M117 365 Q102 393 131 401 L158 382 L145 359Z M320 361 Q348 372 360 351 Q371 379 345 398 L316 383Z" fill="url(#fur)" stroke="#34314d" stroke-width="7"/>
+<path d="M150 140 Q147 92 206 79 Q272 73 302 134 L294 250 Q281 300 228 307 Q169 296 151 247Z" fill="url(#fur)" stroke="#34314d" stroke-width="9"/>
+<path d="M164 121 Q126 97 111 132 Q96 177 143 215 Q162 225 171 207Z M289 119 Q331 96 347 133 Q362 178 313 216 Q295 223 283 205Z" fill="url(#fur)" stroke="#34314d" stroke-width="9"/>
+<path d="M173 94 Q148 41 184 35 Q214 38 205 92 M269 94 Q296 42 326 61 Q343 87 292 116" fill="none" stroke="#d6b77e" stroke-width="15" stroke-linecap="round"/>
+<path d="M182 194 Q194 183 206 194 M248 194 Q261 183 273 194" fill="none" stroke="#54475a" stroke-width="7" stroke-linecap="round"/>
+<path d="M217 219 Q230 228 243 218" fill="none" stroke="#ad7779" stroke-width="5" stroke-linecap="round"/>
+<path d="M154 278 Q228 307 303 277 L322 323 Q231 361 136 322Z" fill="url(#gold)" stroke="#34314d" stroke-width="8"/>
+<circle cx="229" cy="321" r="20" fill="#f7e6bd" stroke="#34314d" stroke-width="6"/><path d="M229 309 L235 321 L229 333 L223 321Z" fill="#7d6495"/>
+<path d="M191 363 Q228 387 268 362" fill="none" stroke="#b7a5cf" stroke-width="7" opacity=".7"/>
+</svg>
