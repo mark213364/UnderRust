@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   build-apk:
-    name: Build ARM64 Android APK
+    name: Build ARMv8 and ARMv7 Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -29,6 +29,8 @@ jobs:
 
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android, armv7-linux-androideabi
 
       - name: Install Java
         uses: actions/setup-java@v4
@@ -59,15 +61,19 @@ jobs:
       - name: Build release APK
         run: crossbundle build android --release
 
-      - name: Verify APK output
+      - name: Verify APK output and both ARM architectures
         run: |
-          find target/android -type f -name "*.apk" -print
-          test -n "$(find target/android -type f -name '*.apk' -print -quit)"
+          APK="$(find target/android -type f -name '*.apk' -print -quit)"
+          test -n "$APK"
+          echo "Checking $APK"
+          unzip -Z1 "$APK" | grep -q "^lib/arm64-v8a/.*\.so$"
+          unzip -Z1 "$APK" | grep -q "^lib/armeabi-v7a/.*\.so$"
+          unzip -Z1 "$APK" | grep "\.so$"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: UnderRust-Android-APK
+          name: UnderRust-Android-ARMv8-ARMv7-APK
           path: target/android/**/*.apk
           if-no-files-found: error
           retention-days: 30
