@@ -78,6 +78,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: UnderRust-Android-ARMv8-ARMv7-APK
-          path: target/android/**/*.apk
+          path: target/android/**/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 30
