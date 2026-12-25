@@ -6,7 +6,7 @@ A community-built Rust/Android-inspired game engine prototype. This repository c
 
 Install Rust, then run `cargo run --release`.
 
-Android APK builds are available through GitHub Actions after pushing changes. See `.github/workflows/android-apk.yml`.
+Android APK builds run through GitHub Actions when Android-related project files change, or manually from the Actions tab. See `.github/workflows/android-apk.yml`.
 
 ## Status
 
